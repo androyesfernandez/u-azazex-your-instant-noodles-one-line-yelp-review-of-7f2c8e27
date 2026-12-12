@@ -8,7 +8,7 @@ going to bed, to `/output/entry.txt`.
 ![rank](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/androyesfernandez/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/rank.svg)
 ![reward](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/androyesfernandez/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/reward.svg)
 
-Competition: https://make.fun/c/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27
+Competition: https://make.fun/bounty/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27
 
 Run it with:
 
